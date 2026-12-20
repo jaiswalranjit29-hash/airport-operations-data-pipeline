@@ -1,4 +1,8 @@
-# Airport Operations Data Pipeline
+# Airport Operation Data Pipeline
+[![Python CI](https://github.com/jaiswalranjit29-hash/airport-operations-data-pipeline/actions/workflows/python-tests.yml/badge.svg)](https://github.com/jaiswalranjit29-hash/airport-operations-data-pipeline/actions/workflows/python-tests.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+[English version](README.en.md)
 
 > Eine kompakte End-to-End-Data-Engineering-Pipeline zur Validierung, Bereinigung, Modellierung und Auswertung synthetischer Flughafenbetriebsdaten.
 
@@ -317,9 +321,8 @@ Der Ordner `powerbi/` enthält unter anderem:
 - Hinweise zum Datenmodell und zu den Beziehungen,
 - Power-Query-Skripte zum Laden der erzeugten CSV-Dateien.
 
-![Power BI – Datenqualitätsübersicht](docs/images/powerbi_data_quality.png)
 
-⚠️ **Hinweis zur `.pbix`-Datei:** Die ursprüngliche Entwicklungsdatei ist bewusst nicht Bestandteil dieser öffentlich vorbereiteten Version. Power-BI-Binärdateien können umgebungsspezifische Service- und Verbindungsmetadaten enthalten. Die enthaltenen PDF-, DAX-, Power-Query- und Modelldokumentationen sowie die Star-Schema-CSVs ermöglichen dennoch eine fachliche Prüfung und einen reproduzierbaren Neuaufbau des Reports.
+⚠️ **Hinweis zur `.pbix`-Datei:** Die ursprüngliche Entwicklungsdatei ist bewusst nicht Bestandteil dieser öffentlich vorbereiteten Version. Power-BI-Binärdateien können umgebungsspezifische Service- und Verbindungsmetadaten enthalten. Die enthaltenen PDF-, DAX-, Power-Query- und Modelldokumentationen sowie die Star-Schema-CSVs ermöglichen dennoch eine fachliche Prüfung und einen reproduzierba
 
 ---
 
@@ -372,3 +375,13 @@ Die folgenden Punkte sind **noch nicht Teil der aktuellen Implementierung**, bie
 - Erweiterte Datenqualitätskennzahlen und Run-to-Run-Trendanalysen hinzufügen.
 - Weitere Datenquellen wie APIs oder Object Storage unterstützen.
 - Eine vollständig bereinigte `.pbix`-Datei ausschließlich aus lokalen Projektquellen neu erstellen.
+
+---
+
+## Mitwirken
+
+Beiträge sind willkommen — siehe [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Lizenz
+
+[MIT](LICENSE)
